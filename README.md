@@ -20,11 +20,13 @@ The repo intentionally contains only reusable instructions, templates, and helpe
 - `video-subtitle/SKILL.md` — main Codex skill.
 - `video-subtitle/references/` — detailed workflow notes.
 - `video-subtitle/assets/templates/` — safe placeholder ASS templates.
-- `video-subtitle/scripts/` — small helpers for ASS auditing, SRT export, and preview rendering.
+- `video-subtitle/scripts/` — helpers for YouTube download, media extraction, ASS auditing, SRT export, preview rendering, and upload-ready video assembly.
 
 ## Quick checks
 
 ```powershell
 python C:/Users/Admin/.codex/skills/.system/skill-creator/scripts/quick_validate.py video-subtitle
 python video-subtitle/scripts/ass_audit.py ../Arknights_Endfield_Burning_Butterfly/Butterfly_in_Ashes.3lang.ass
+python video-subtitle/scripts/download_youtube_media.py "https://youtu.be/VIDEO_ID" --mode video --quality 1440p --out-dir downloads
+python video-subtitle/scripts/extract_media_assets.py input.mp4 --frames-fps 1 --audio-format wav --out-dir assets_out
 ```

@@ -1,4 +1,4 @@
 interface:
   display_name: "Video Subtitle"
-  short_description: "Create and polish ASS/SRT subtitle projects for music videos."
-  default_prompt: "Use this skill to create, review, sync, style, export, or render subtitles for a music video."
+  short_description: "Download media, create ASS/SRT subtitles, and render upload-ready music videos."
+  default_prompt: "Use this skill to download/source media, extract frames/audio, create or review ASS/SRT subtitles, and render a YouTube-ready music video."
