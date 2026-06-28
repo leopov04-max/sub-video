@@ -1,0 +1,221 @@
+[Script Info]
+; Vietsub project: Butterfly in Ashes / 焚蝶
+; Target video: Butterfly_in_Ashes.mp4
+; Timing source: official Chinese/English lyrics video cross-checked with Whisper small zh and target-audio waveform offset.
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 2560
+PlayResY: 1440
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: ChineseTop,Microsoft YaHei UI,76,&H00F9FEFF,&H000000FF,&H004B191A,&H7A120808,-1,0,0,0,100,100,1.2,0,1,4.2,1.1,2,130,130,345,1
+Style: EnglishMid,Cambria,54,&H00F7FBFF,&H000000FF,&H004B191A,&H7A120808,-1,-1,0,0,100,100,0.1,0,1,3.6,0.9,2,150,150,247,1
+Style: VietnameseBottom,Cambria,58,&H00FFF8FF,&H000000FF,&H004B191A,&H80120808,-1,-1,0,0,98,100,0.1,0,1,4.0,1.0,2,140,140,150,1
+Style: SongTitle,Noto Serif CJK SC,86,&H00FFF8FF,&H000000FF,&H004B191A,&H70120808,-1,0,0,0,100,100,1,0,1,4.0,1.0,5,160,160,0,1
+Style: Credit,Palatino Linotype,38,&H00F4FCFF,&H000000FF,&H004B191A,&H70120808,0,-1,0,0,100,100,0.2,0,1,2.8,0.8,5,180,180,0,1
+Style: Note,Palatino Linotype,46,&H00EEF8FF,&H000000FF,&H00512A21,&H70120808,0,-1,0,0,100,100,0.1,0,1,3.2,0.9,8,140,140,86,1
+Style: NoteList,Palatino Linotype,30,&H00F4FCFF,&H000000FF,&H004B191A,&H70120808,0,-1,0,0,100,100,0.1,0,1,2.4,0.6,5,180,180,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Comment: 6,0:00:03.00,0:00:09.00,SongTitle,Title,0,0,0,,{\an5\pos(1280,930)\fad(600,600)\blur0.4}焚蝶\N{\fs46}Thiêu Điệp - Burning Butterfly
+Comment: 6,0:00:09.20,0:00:15.50,Credit,Music,0,0,0,,{\an5\pos(1280,990)\fad(450,450)\blur0.35}Lyrics: Aurora Sky\NComposer: Aurora Sky / Lucien X\NArrangement: Aurora Sky
+Comment: 6,0:00:15.70,0:00:21.50,Credit,OST,0,0,0,,{\an5\pos(1280,995)\fad(450,450)\blur0.35}Arknights: Endfield - Zhuang Fangyi's OST\NMinh Nhật Phương Chu: Chung Mạt Địa - nhạc chủ đề Trang Phương Nghi
+
+Comment: 6,0:00:21.70,0:00:24.80,Credit,Vietsub,0,0,0,,{\an5\pos(1280,995)\fad(350,300)\blur0.35}Nhóm dịch: Observer Team\NBản dịch tiếng Việt bởi: Askarefr
+
+Dialogue: 4,0:01:03.30,0:01:11.10,Note,Note-01,0,0,0,,{\fad(160,160)\blur0.35}(1. Lan Nhân Nhứ Quả / 兰因絮果: mối tình khởi đầu đẹp đẽ nhưng kết thúc tan tác, chia ly)
+Dialogue: 4,0:03:31.50,0:03:46.80,Note,Note-02,0,0,0,,{\fad(160,160)\blur0.35}(2. Lời hồi đáp của Endmin với Trang Phương Nghi)
+
+Dialogue: 4,0:03:46.80,0:03:50.00,Note,Note-03,0,0,0,,{\fad(160,160)\blur0.35}(3. Vãng sinh chú / Rebirth Mantra)
+
+Dialogue: 2,0:00:27.80,0:00:32.60,ChineseTop,CN-01,0,0,0,,{\fad(120,120)\blur0.35}天边的钟声响起
+Dialogue: 1,0:00:27.80,0:00:32.60,EnglishMid,EN-01,0,0,0,,{\fad(120,120)\blur0.35}The bells toll at the horizon's edge
+Dialogue: 0,0:00:27.80,0:00:32.60,VietnameseBottom,VI-01,0,0,0,,{\fad(120,120)\blur0.35}Tiếng chuông vọng lại từ phía chân trời xa
+
+Dialogue: 2,0:00:32.60,0:00:35.40,ChineseTop,CN-02,0,0,0,,{\fad(120,120)\blur0.35}穿梭在死去的梦境里
+Dialogue: 1,0:00:32.60,0:00:35.40,EnglishMid,EN-02,0,0,0,,{\fad(120,120)\blur0.35}Wandering through dead dreams
+Dialogue: 0,0:00:32.60,0:00:35.40,VietnameseBottom,VI-02,0,0,0,,{\fad(120,120)\blur0.35}Dạo bước giữa những giấc mộng đã tàn phai
+
+Dialogue: 2,0:00:35.40,0:00:39.60,ChineseTop,CN-03,0,0,0,,{\fad(120,120)\blur0.35}不曾留下痕迹
+Dialogue: 1,0:00:35.40,0:00:39.60,EnglishMid,EN-03,0,0,0,,{\fad(120,120)\blur0.35}Leaving no trace behind
+Dialogue: 0,0:00:35.40,0:00:39.60,VietnameseBottom,VI-03,0,0,0,,{\fad(120,120)\blur0.35}Chẳng hề lưu lại lấy một dấu vết nào
+
+Dialogue: 2,0:00:42.60,0:00:47.20,ChineseTop,CN-04,0,0,0,,{\fad(120,120)\blur0.35}来不及去告诉你
+Dialogue: 1,0:00:42.60,0:00:47.20,EnglishMid,EN-04,0,0,0,,{\fad(120,120)\blur0.35}I didn't have time to tell you
+Dialogue: 0,0:00:42.60,0:00:47.20,VietnameseBottom,VI-04,0,0,0,,{\fad(120,120)\blur0.35}Còn chưa kịp tỏ bày cùng người
+
+Dialogue: 2,0:00:47.60,0:00:50.30,ChineseTop,CN-05,0,0,0,,{\fad(120,120)\blur0.35}我暮霭般不见底的尘心
+Dialogue: 1,0:00:47.60,0:00:50.30,EnglishMid,EN-05,0,0,0,,{\fad(120,120)\blur0.35}My dust-stained heart, bottomless as twilight
+Dialogue: 0,0:00:47.60,0:00:50.30,VietnameseBottom,VI-05,0,0,0,,{\fad(120,120)\blur0.35}Mảnh trần tâm u tối tựa sương chiều của em
+
+Dialogue: 2,0:00:50.30,0:00:55.70,ChineseTop,CN-06,0,0,0,,{\fad(120,120)\blur0.35}见了光 因为你
+Dialogue: 1,0:00:50.30,0:00:55.70,EnglishMid,EN-06,0,0,0,,{\fad(120,120)\blur0.35}saw the light because of you
+Dialogue: 0,0:00:50.30,0:00:55.70,VietnameseBottom,VI-06,0,0,0,,{\fad(120,120)\blur0.35}có thể sáng lên lần này chính là nhờ có người.
+
+Dialogue: 2,0:00:56.10,0:01:03.30,ChineseTop,CN-07,0,0,0,,{\fad(120,120)\blur0.35}磷火浸染荒原一瞬就此飘零
+Dialogue: 1,0:00:56.10,0:01:03.30,EnglishMid,EN-07,0,0,0,,{\fad(120,120)\blur0.35}Will o' the wisp stains the wasteland; in an instant, they fade away
+Dialogue: 0,0:00:56.10,0:01:03.30,VietnameseBottom,VI-07,0,0,0,,{\fad(120,120)\blur0.35}Lửa lân tinh nhuộm thắm chốn hoang nguyên, trong phút chốc hóa hư vô phiêu dạt
+
+Dialogue: 2,0:01:03.30,0:01:11.10,ChineseTop,CN-08,0,0,0,,{\fad(120,120)\blur0.35}生着灭着一念缘起絮果兰因
+Dialogue: 1,0:01:03.30,0:01:11.10,EnglishMid,EN-08,0,0,0,,{\fad(120,120)\blur0.35}Birth and death—a single thought gives rise to fleeting fruits and causes
+Dialogue: 0,0:01:03.30,0:01:11.10,VietnameseBottom,VI-08,0,0,0,,{\fad(120,120)\blur0.35\fscx88}Sinh diệt luân hồi, một niệm duyên khởi, dẫu là "Nhứ quả" vẫn hóa "Lan nhân" [1]
+
+Dialogue: 2,0:01:11.10,0:01:14.40,ChineseTop,CN-09,0,0,0,,{\fad(120,120)\blur0.35}焚香一缕随风飘远去
+Dialogue: 1,0:01:11.10,0:01:14.40,EnglishMid,EN-09,0,0,0,,{\fad(120,120)\blur0.35}A wisp of incense drifts far away on the wind
+Dialogue: 0,0:01:11.10,0:01:14.40,VietnameseBottom,VI-09,0,0,0,,{\fad(120,120)\blur0.35}Một làn hương trầm, theo gió thoảng bay xa
+
+Dialogue: 2,0:01:14.40,0:01:18.70,ChineseTop,CN-10,0,0,0,,{\fad(120,120)\blur0.35}生命它转啊转谁会是你
+Dialogue: 1,0:01:14.40,0:01:18.70,EnglishMid,EN-10,0,0,0,,{\fad(120,120)\blur0.35}Life spins and spins—who will be you?
+Dialogue: 0,0:01:14.40,0:01:18.70,VietnameseBottom,VI-10,0,0,0,,{\fad(120,120)\blur0.35}Hỏi người sẽ là ai? Khi bánh xe sinh mệnh cứ xoay vần.
+
+Dialogue: 2,0:01:18.70,0:01:25.60,ChineseTop,CN-11,0,0,0,,{\fad(120,120)\blur0.35}斑驳的色彩模糊却又熟悉
+Dialogue: 1,0:01:18.70,0:01:25.60,EnglishMid,EN-11,0,0,0,,{\fad(120,120)\blur0.35}Mottled colors, blurred yet familiar
+Dialogue: 0,0:01:18.70,0:01:25.60,VietnameseBottom,VI-11,0,0,0,,{\fad(120,120)\blur0.35}Sắc màu loang lổ, tuy mờ ảo mà quá đỗi thân thuộc
+
+Dialogue: 2,0:01:27.00,0:01:30.00,ChineseTop,CN-12,0,0,0,,{\fad(120,120)\blur0.35}无声子夜翩跹指间
+Dialogue: 1,0:01:27.00,0:01:30.00,EnglishMid,EN-12,0,0,0,,{\fad(120,120)\blur0.35}The silent night dances between my fingers
+Dialogue: 0,0:01:27.00,0:01:30.00,VietnameseBottom,VI-12,0,0,0,,{\fad(120,120)\blur0.35}Đêm khuya lặng lẽ dập dìu nơi đầu ngón tay em
+
+Dialogue: 2,0:01:30.50,0:01:34.00,ChineseTop,CN-13,0,0,0,,{\fad(120,120)\blur0.35}谁拾获着散落的碎片
+Dialogue: 1,0:01:30.50,0:01:34.00,EnglishMid,EN-13,0,0,0,,{\fad(120,120)\blur0.35}Who gathers the scattered fragments?
+Dialogue: 0,0:01:30.50,0:01:34.00,VietnameseBottom,VI-13,0,0,0,,{\fad(120,120)\blur0.35}Ai là người đã nhặt lại những mảnh vỡ ấy?
+
+Dialogue: 2,0:01:34.50,0:01:37.50,ChineseTop,CN-14,0,0,0,,{\fad(120,120)\blur0.35}你说忘了吧又回头
+Dialogue: 1,0:01:34.50,0:01:37.50,EnglishMid,EN-14,0,0,0,,{\fad(120,120)\blur0.35}You said, “Forget it,” yet turned back
+Dialogue: 0,0:01:34.50,0:01:37.50,VietnameseBottom,VI-14,0,0,0,,{\fad(120,120)\blur0.35\fscx86}Người bảo em rằng "hãy quên đi", nhưng chính người lại ngoảnh đầu nhìn lại
+
+Dialogue: 2,0:01:38.00,0:01:40.00,ChineseTop,CN-15,0,0,0,,{\fad(120,120)\blur0.35}不舍得远走
+Dialogue: 1,0:01:38.00,0:01:40.00,EnglishMid,EN-15,0,0,0,,{\fad(120,120)\blur0.35}Unwilling to walk away
+Dialogue: 0,0:01:38.00,0:01:40.00,VietnameseBottom,VI-15,0,0,0,,{\fad(120,120)\blur0.35}Bởi lòng còn bao mối tơ vương, chẳng nỡ rời...
+
+Dialogue: 2,0:01:40.80,0:01:44.75,ChineseTop,CN-16,0,0,0,,{\fad(120,120)\blur0.35}如果你迷失在无明中
+Dialogue: 1,0:01:40.80,0:01:44.75,EnglishMid,EN-16,0,0,0,,{\fad(120,120)\blur0.35}If you are lost in ignorance
+Dialogue: 0,0:01:40.80,0:01:44.75,VietnameseBottom,VI-16,0,0,0,,{\fad(120,120)\blur0.35}Nếu như người lạc lối giữa cõi vô minh
+
+Dialogue: 2,0:01:45.00,0:01:47.50,ChineseTop,CN-17,0,0,0,,{\fad(120,120)\blur0.35}我会为你守候
+Dialogue: 1,0:01:45.00,0:01:47.50,EnglishMid,EN-17,0,0,0,,{\fad(120,120)\blur0.35}I will wait for you
+Dialogue: 0,0:01:45.00,0:01:47.50,VietnameseBottom,VI-17,0,0,0,,{\fad(120,120)\blur0.35}Em sẽ luôn ở đây mà chờ đợi người
+
+Dialogue: 2,0:01:48.00,0:01:53.00,ChineseTop,CN-18,0,0,0,,{\fad(120,120)\blur0.35}等到春暖花开的时候
+Dialogue: 1,0:01:48.00,0:01:53.00,EnglishMid,EN-18,0,0,0,,{\fad(120,120)\blur0.35}Until spring arrives and flowers bloom
+Dialogue: 0,0:01:48.00,0:01:53.00,VietnameseBottom,VI-18,0,0,0,,{\fad(120,120)\blur0.35}Cho đến ngày xuân ấm áp, muôn hoa khoe sắc nở
+
+Dialogue: 2,0:01:54.00,0:01:58.20,ChineseTop,CN-19,0,0,0,,{\fad(120,120)\blur0.35}都会再度重逢
+Dialogue: 1,0:01:54.00,0:01:58.20,EnglishMid,EN-19,0,0,0,,{\fad(120,120)\blur0.35}We will meet all over again
+Dialogue: 0,0:01:54.00,0:01:58.20,VietnameseBottom,VI-19,0,0,0,,{\fad(120,120)\blur0.35}Đôi ta nhất định sẽ lại trùng phùng.
+
+Dialogue: 2,0:02:15.00,0:02:20.00,ChineseTop,CN-20,0,0,0,,{\fad(120,120)\blur0.35}黑夜流转个不停
+Dialogue: 1,0:02:15.00,0:02:20.00,EnglishMid,EN-20,0,0,0,,{\fad(120,120)\blur0.35}The night flows endlessly
+Dialogue: 0,0:02:15.00,0:02:20.00,VietnameseBottom,VI-20,0,0,0,,{\fad(120,120)\blur0.35}Màn đêm vô tận mãi luân chuyển không ngừng
+
+Dialogue: 2,0:02:20.00,0:02:23.00,ChineseTop,CN-21,0,0,0,,{\fad(120,120)\blur0.35}呓语腾空着怦然坠地
+Dialogue: 1,0:02:20.00,0:02:23.00,EnglishMid,EN-21,0,0,0,,{\fad(120,120)\blur0.35}Whispers soar into the air, then plummet to the ground
+Dialogue: 0,0:02:20.00,0:02:23.00,VietnameseBottom,VI-21,0,0,0,,{\fad(120,120)\blur0.35}Lời mộng mị bay vút lên không, rồi bỗng chốc rơi rụng tơi bời
+
+Dialogue: 2,0:02:23.00,0:02:28.70,ChineseTop,CN-22,0,0,0,,{\fad(120,120)\blur0.35}为什么 在哭啼
+Dialogue: 1,0:02:23.00,0:02:28.70,EnglishMid,EN-22,0,0,0,,{\fad(120,120)\blur0.35}Why were they crying?
+Dialogue: 0,0:02:23.00,0:02:28.70,VietnameseBottom,VI-22,0,0,0,,{\fad(120,120)\blur0.35}Vì cớ gì... lại nức nở khóc than?
+
+Dialogue: 2,0:02:29.00,0:02:35.00,ChineseTop,CN-23,0,0,0,,{\fad(120,120)\blur0.35}我知道花会凋零
+Dialogue: 1,0:02:29.00,0:02:35.00,EnglishMid,EN-23,0,0,0,,{\fad(120,120)\blur0.35}I know flowers will wither
+Dialogue: 0,0:02:29.00,0:02:35.00,VietnameseBottom,VI-23,0,0,0,,{\fad(120,120)\blur0.35}Dẫu em biết rằng những bông hoa sẽ đến lúc úa tàn
+
+Dialogue: 2,0:02:35.00,0:02:38.00,ChineseTop,CN-24,0,0,0,,{\fad(120,120)\blur0.35}结出的果依然如此充盈
+Dialogue: 1,0:02:35.00,0:02:38.00,EnglishMid,EN-24,0,0,0,,{\fad(120,120)\blur0.35}Yet the fruit that has ripened remains as plump as ever
+Dialogue: 0,0:02:35.00,0:02:38.00,VietnameseBottom,VI-24,0,0,0,,{\fad(120,120)\blur0.35}Nhưng khi thấy quả ngọt kết tinh viên mãn
+
+Dialogue: 2,0:02:38.00,0:02:42.40,ChineseTop,CN-25,0,0,0,,{\fad(120,120)\blur0.35}多辉煌 多美丽
+Dialogue: 1,0:02:38.00,0:02:42.40,EnglishMid,EN-25,0,0,0,,{\fad(120,120)\blur0.35}So splendid, so beautiful
+Dialogue: 0,0:02:38.00,0:02:42.40,VietnameseBottom,VI-25,0,0,0,,{\fad(120,120)\blur0.35}Em lại thấy thật huy hoàng, thật rực rỡ biết bao!
+
+Dialogue: 2,0:02:42.40,0:02:51.00,ChineseTop,CN-26,0,0,0,,{\fad(120,120)\blur0.35}磷火浸染荒原一瞬就此飘零
+Dialogue: 1,0:02:42.40,0:02:51.00,EnglishMid,EN-26,0,0,0,,{\fad(120,120)\blur0.35}Will o' the wisp stains the wasteland; in an instant, they fade away
+Dialogue: 0,0:02:42.40,0:02:51.00,VietnameseBottom,VI-26,0,0,0,,{\fad(120,120)\blur0.35}Lửa lân tinh nhuộm thắm chốn hoang nguyên, trong phút chốc hóa hư vô phiêu dạt
+
+Dialogue: 2,0:02:51.00,0:02:57.00,ChineseTop,CN-27,0,0,0,,{\fad(120,120)\blur0.35}生着灭着一念缘起絮果兰因
+Dialogue: 1,0:02:51.00,0:02:57.00,EnglishMid,EN-27,0,0,0,,{\fad(120,120)\blur0.35}Birth and death—a single thought gives rise to fleeting fruits and causes
+Dialogue: 0,0:02:51.00,0:02:57.00,VietnameseBottom,VI-27,0,0,0,,{\fad(120,120)\blur0.35}Truyện đời sinh diệt, một ý niệm làm muôn duyên sinh khởi, dẫu "Nhứ quả" lại hóa "Lan nhân"
+
+Dialogue: 2,0:02:58.00,0:03:01.20,ChineseTop,CN-28,0,0,0,,{\fad(120,120)\blur0.35}你能听到吗我好想你
+Dialogue: 1,0:02:58.00,0:03:01.20,EnglishMid,EN-28,0,0,0,,{\fad(120,120)\blur0.35}Can you hear me? I miss you so much
+Dialogue: 0,0:02:58.00,0:03:01.20,VietnameseBottom,VI-28,0,0,0,,{\fad(120,120)\blur0.35}Biết bao nhiêu nỗi nhớ thương trong trái tim em! Ở nơi phương xa, người có thấu chăng?
+
+Dialogue: 2,0:03:01.80,0:03:05.00,ChineseTop,CN-29,0,0,0,,{\fad(120,120)\blur0.35}别再流泪啦我在这里
+Dialogue: 1,0:03:01.80,0:03:05.00,EnglishMid,EN-29,0,0,0,,{\fad(120,120)\blur0.35}Don't cry anymore; I'm right here
+Dialogue: 0,0:03:01.80,0:03:05.00,VietnameseBottom,VI-29,0,0,0,,{\fad(120,120)\blur0.35}Xin đừng rơi lệ nữa, em vẫn ở ngay đây mà!
+
+Dialogue: 2,0:03:06.00,0:03:12.00,ChineseTop,CN-30,0,0,0,,{\fad(120,120)\blur0.35}斑驳的色彩模糊却又熟悉
+Dialogue: 1,0:03:06.00,0:03:12.00,EnglishMid,EN-30,0,0,0,,{\fad(120,120)\blur0.35}Mottled colors, blurred yet familiar
+Dialogue: 0,0:03:06.00,0:03:12.00,VietnameseBottom,VI-30,0,0,0,,{\fad(120,120)\blur0.35}Sắc màu loang lổ mờ mờ ảo ảo mà lại quá đỗi thân thuộc
+
+Dialogue: 2,0:03:17.50,0:03:20.50,ChineseTop,CN-31,0,0,0,,{\fad(120,120)\blur0.35}无声子夜翩跹指间
+Dialogue: 1,0:03:17.50,0:03:20.50,EnglishMid,EN-31,0,0,0,,{\fad(120,120)\blur0.35}The silent night dances between my fingers
+Dialogue: 0,0:03:17.50,0:03:20.50,VietnameseBottom,VI-31,0,0,0,,{\fad(120,120)\blur0.35}Đêm khuya lặng lẽ như cánh bướm dập dìu nơi đầu ngón tay em
+
+Dialogue: 2,0:03:21.00,0:03:24.50,ChineseTop,CN-32,0,0,0,,{\fad(120,120)\blur0.35}谁拾获着散落的碎片
+Dialogue: 1,0:03:21.00,0:03:24.50,EnglishMid,EN-32,0,0,0,,{\fad(120,120)\blur0.35}Who gathers the scattered fragments?
+Dialogue: 0,0:03:21.00,0:03:24.50,VietnameseBottom,VI-32,0,0,0,,{\fad(120,120)\blur0.35}Ai là người đã nhặt lại những mảnh vỡ vụn rơi?
+
+Dialogue: 2,0:03:25.00,0:03:27.00,ChineseTop,CN-33,0,0,0,,{\fad(120,120)\blur0.35}你说忘了吧又回头
+Dialogue: 1,0:03:25.00,0:03:27.00,EnglishMid,EN-33,0,0,0,,{\fad(120,120)\blur0.35}You said, “Forget it,” yet turned back
+Dialogue: 0,0:03:25.00,0:03:27.00,VietnameseBottom,VI-33,0,0,0,,{\fad(120,120)\blur0.35}Chính người bảo em rằng "hãy quên đi", nhưng lại ngoảnh đầu nhìn lại
+
+Dialogue: 2,0:03:27.50,0:03:31.00,ChineseTop,CN-34,0,0,0,,{\fad(120,120)\blur0.35}不舍得远走
+Dialogue: 1,0:03:27.50,0:03:31.00,EnglishMid,EN-34,0,0,0,,{\fad(120,120)\blur0.35}Unwilling to walk away
+Dialogue: 0,0:03:27.50,0:03:31.00,VietnameseBottom,VI-34,0,0,0,,{\fad(120,120)\blur0.35}Bởi lòng còn bao mối tơ vương, chẳng nỡ rời...
+
+Dialogue: 2,0:03:31.50,0:03:35.50,ChineseTop,CN-35,0,0,0,,{\fad(120,120)\blur0.35}如果你迷失在无明中
+Dialogue: 1,0:03:31.50,0:03:35.50,EnglishMid,EN-35,0,0,0,,{\fad(120,120)\blur0.35}If you are lost in ignorance
+Dialogue: 0,0:03:31.50,0:03:35.50,VietnameseBottom,VI-35,0,0,0,,{\fad(120,120)\blur0.35}Nếu như em lạc lối giữa cõi vô minh [2]
+
+Dialogue: 2,0:03:36.00,0:03:38.00,ChineseTop,CN-36,0,0,0,,{\fad(120,120)\blur0.35}我会为你守候
+Dialogue: 1,0:03:36.00,0:03:38.00,EnglishMid,EN-36,0,0,0,,{\fad(120,120)\blur0.35}I will wait for you
+Dialogue: 0,0:03:36.00,0:03:38.00,VietnameseBottom,VI-36,0,0,0,,{\fad(120,120)\blur0.35}Thì anh sẽ luôn ở đây chờ đợi
+
+Dialogue: 2,0:03:38.50,0:03:43.60,ChineseTop,CN-37,0,0,0,,{\fad(120,120)\blur0.35}等到春暖花开的时候
+Dialogue: 1,0:03:38.50,0:03:43.60,EnglishMid,EN-37,0,0,0,,{\fad(120,120)\blur0.35}Until spring arrives and flowers bloom
+Dialogue: 0,0:03:38.50,0:03:43.60,VietnameseBottom,VI-37,0,0,0,,{\fad(120,120)\blur0.35}Cho đến ngày xuân hoa nở
+
+Dialogue: 2,0:03:45.00,0:03:46.80,ChineseTop,CN-38,0,0,0,,{\fad(120,120)\blur0.35}都会再度重逢
+Dialogue: 1,0:03:45.00,0:03:46.80,EnglishMid,EN-38,0,0,0,,{\fad(120,120)\blur0.35}We will meet all over again
+Dialogue: 0,0:03:45.00,0:03:46.80,VietnameseBottom,VI-38,0,0,0,,{\fad(120,120)\blur0.35}Đôi ta sẽ lại tương phùng
+
+
+
+
+
+Dialogue: 2,0:03:46.80,0:03:50.00,ChineseTop,CN-39,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 悉耽婆毗，阿弥唎哆 毗迦兰帝
+Dialogue: 1,0:03:46.80,0:03:50.00,EnglishMid,EN-39,0,0,0,,{\fad(80,80)\blur0.35}Arisen of Immortality; Nectar-miracle one!
+Dialogue: 0,0:03:46.80,0:03:50.00,VietnameseBottom,VI-39,0,0,0,,{\fad(80,80)\blur0.35\fscx88}Cam lộ phát sinh, viên thành diệu quả; dũng mãnh thù thắng vô biên [3]
+
+Dialogue: 2,0:03:50.50,0:03:54.00,ChineseTop,CN-40,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 毗迦兰多，伽弥腻 伽伽那
+Dialogue: 1,0:03:50.50,0:03:54.00,EnglishMid,EN-40,0,0,0,,{\fad(80,80)\blur0.35}(It) performs miracle with nectar; it makes nectar~
+Dialogue: 0,0:03:50.50,0:03:54.00,VietnameseBottom,VI-40,0,0,0,,{\fad(80,80)\blur0.35\fscx92}Nguyện tiến đến sức cam lộ dũng mãnh, rải khắp cõi hư không
+
+Dialogue: 2,0:03:54.30,0:03:57.00,ChineseTop,CN-41,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 悉耽婆毗，阿弥唎哆 毗迦兰帝
+Dialogue: 1,0:03:54.30,0:03:57.00,EnglishMid,EN-41,0,0,0,,{\fad(80,80)\blur0.35}Arisen of Immortality; Nectar-miracle one!
+Dialogue: 0,0:03:54.30,0:03:57.00,VietnameseBottom,VI-41,0,0,0,,{\fad(80,80)\blur0.35\fscx88}Cam lộ phát sinh, viên thành diệu quả; dũng mãnh thù thắng vô biên
+
+Dialogue: 2,0:03:57.50,0:04:01.00,ChineseTop,CN-42,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 毗迦兰多，枳多迦唎 娑婆诃
+Dialogue: 1,0:03:57.50,0:04:01.00,EnglishMid,EN-42,0,0,0,,{\fad(80,80)\blur0.35}(It) performs miracle with nectar—glory in sky, All Hail!
+Dialogue: 0,0:03:57.50,0:04:01.00,VietnameseBottom,VI-42,0,0,0,,{\fad(80,80)\blur0.35\fscx88}Nguyện tiến đến sức cam lộ dũng mãnh; khắp hư không ngợi khen rằng: Cát tường viên mãn!
+
+Dialogue: 2,0:04:01.55,0:04:05.00,ChineseTop,CN-43,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 悉耽婆毗，阿弥唎哆 毗迦兰帝
+Dialogue: 1,0:04:01.55,0:04:05.00,EnglishMid,EN-43,0,0,0,,{\fad(80,80)\blur0.35}Arisen of Immortality; Nectar-miracle one!
+Dialogue: 0,0:04:01.55,0:04:05.00,VietnameseBottom,VI-43,0,0,0,,{\fad(80,80)\blur0.35\fscx88}Cam lộ phát sinh, viên thành diệu quả; dũng mãnh thù thắng vô biên
+
+Dialogue: 2,0:04:05.15,0:04:08.80,ChineseTop,CN-44,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 毗迦兰多，伽弥腻 伽伽那
+Dialogue: 1,0:04:05.15,0:04:08.80,EnglishMid,EN-44,0,0,0,,{\fad(80,80)\blur0.35}(It) performs miracle with nectar; it makes nectar~
+Dialogue: 0,0:04:05.15,0:04:08.80,VietnameseBottom,VI-44,0,0,0,,{\fad(80,80)\blur0.35\fscx92}Nguyện tiến đến sức cam lộ dũng mãnh, tỏa khắp cõi hư không
+
+Dialogue: 2,0:04:09.00,0:04:12.00,ChineseTop,CN-45,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 悉耽婆毗，阿弥唎哆 毗迦兰帝
+Dialogue: 1,0:04:09.00,0:04:12.00,EnglishMid,EN-45,0,0,0,,{\fad(80,80)\blur0.35}Arisen of Immortality; Nectar-miracle one!
+Dialogue: 0,0:04:09.00,0:04:12.00,VietnameseBottom,VI-45,0,0,0,,{\fad(80,80)\blur0.35\fscx88}Cam lộ phát sinh, viên thành diệu quả; dũng mãnh thù thắng vô biên
+
+Dialogue: 2,0:04:12.30,0:04:17.50,ChineseTop,CN-46,0,0,0,,{\fad(80,80)\blur0.35}阿弥唎哆 毗迦兰多，枳多迦唎 娑婆诃
+Dialogue: 1,0:04:12.30,0:04:17.50,EnglishMid,EN-46,0,0,0,,{\fad(80,80)\blur0.35}(It) performs miracle with nectar—glory in sky, All Hail!
+Dialogue: 0,0:04:12.30,0:04:17.50,VietnameseBottom,VI-46,0,0,0,,{\fad(80,80)\blur0.35\fscx88}Nguyện tiến đến sức cam lộ dũng mãnh; hư không vang tiếng ngợi khen: Cát tường viên mãn!
